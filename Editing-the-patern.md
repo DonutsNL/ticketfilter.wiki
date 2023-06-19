@@ -9,6 +9,8 @@ This plugin currently does not have a config page. I might add it in the future 
 
 * Line 63 should have a `**public constant**` named `**MATCHPATERNS**`.
 
+# Changing the pattern to look for
+
 * This line SHOULD contain an array ( [ ... ] ) containing the Regular Expression patterns you want to match.
 * The plugin will itterate through all provided patterns, multiple are allowed.
 * Each pattern is required to contain a named matchgroup, see provided examples (?<match>PATERN WE ARE LOOKING FOR).
